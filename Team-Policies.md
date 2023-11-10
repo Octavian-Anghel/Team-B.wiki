@@ -1,0 +1,3 @@
+Team Policies
+
+Review Policy: All team members shall have their deliverable work reviewed by another team member one day before the deliverable team review. This review process will be conducted by roles (i.e. developers will review each other's work while PM and Designer will review each other's work). This way, reviewers are already well familiar with each other's work and can expedite the review process. Reviews will be done with task guidelines open to ensure that all requirements are met. Any questions about the reviewed work will be asked of the author in order to clarify any ambiguity or misconceptions.
